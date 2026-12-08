@@ -1,2 +1,3 @@
-# mildly-inconveniencing-apps
-Satirical ads for apps that don't exist (thankfully)
+﻿# Mildly Inconveniencing Apps
+
+Satirical ads for apps that don't exist (thankfully).
